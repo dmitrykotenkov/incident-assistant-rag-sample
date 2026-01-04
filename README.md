@@ -1,1 +1,1 @@
-# incident-assistant-rag-sample
+# Incident Assistant RAG AI project sample.
